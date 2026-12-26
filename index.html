@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Our Solar System</title>
+</head>
+<body>
+<header>
+<h1>🪐 Solar System Explorer</h1>
+<nav>
+    <a href="#planet-data">Explore Data</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+</header>  
+<main>
+    <section class="introduction">
+        <h2>Explore Our Solar System Through Data</h2>
+    <p>Discover the wonders of our solar system through planetary facts, images and data.
+        Learn how each planet is unique and explore the fascinating world beyond Earth.</p>
+    </section>
+   <section class="planetary-data">
+        <h2>How Planetary Data Helps Us Understand Space</h2>
+     <p>Planetary data helps scientists understand the size, distance, temperature and movement of planets. By studying these facts,
+        we can learn more about how our solar system works.</p>
+        <video width="500" height="300" autoplay muted loop controls>
+    <source src="solar-system.mp4" type="video/mp4">
+</video>
+</section>
+<hr>
+
+<section class="planetary-visual">
+    <h2>Visualizing the Differences Between Planets</h2>
+    <figure>
+    <img src="planets.jpg" 
+         alt="Eight planets arranged in order from the Sun"
+         width="500"
+         height="300">
+
+    <figcaption>
+        A view of the eight planets in our solar system.
+    </figcaption>
+</figure>
+</section>
+<hr>
+
+<section class="planet-facts" id="planet-data">
+    <h2>Planetary Facts at a Glance</h2>
+
+    <table>
+        <caption>Comparison of the eight planets in our solar system</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Planet</th>
+                <th scope="col">Position from Sun</th>
+                <th scope="col">Type</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">Mercury</th>
+                <td>1st</td>
+                <td>Terrestrial</td>
+            </tr>
+            <tr>
+                <th scope="row">Venus</th>
+                <td>2nd</td>
+                <td>Terrestrial</td>
+            </tr>
+            <tr>
+                <th scope="row">Earth</th>
+                <td>3rd</td>
+                <td>Terrestrial</td>
+            </tr>
+            <tr>
+                <th scope="row">Mars</th>
+                <td>4th</td>
+                <td>Terrestrial</td>
+            </tr>
+            <tr>
+                <th scope="row">Jupiter</th>
+                <td>5th</td>
+                <td>Gas giant</td>
+            </tr>
+            <tr>
+                <th scope="row">Saturn</th>
+                <td>6th</td>
+                <td>Gas giant</td>
+            </tr>
+            <tr>
+                <th scope="row">Uranus</th>
+                <td>7th</td>
+                <td>Ice giant</td>
+            </tr>
+            <tr>
+                <th scope="row">Neptune</th>
+                <td>8th</td>
+                <td>Ice giant</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+    <hr>
+
+<section class="contact-form" id="contact">
+    <h2>Have Questions About Planetary Science?</h2>
+    <form>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required minlength="10" maxlength="20">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" maxlength="11" required>
+        <label for="city">Select Your City:</label>
+        <select id="city" name="city" required>
+    <option value="">Choose your city</option>
+    <option value="Ikeja">Ikeja</option>
+    <option value="Ogba">Ogba</option>
+    <option value="Yaba">Yaba</option>
+    <option value="Surulere">Surulere</option>
+    <option value="Lekki">Lekki</option>
+    <option value="Ajah">Ajah</option>
+    <option value="Victoria Island">Victoria Island</option>
+    <option value="Ikorodu">Ikorodu</option>
+    <option value="Agege">Agege</option>
+    <option value="Apapa">Apapa</option>
+        </select>
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message" maxlength="100" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+</main>
+    <footer class="site-footer">
+    <h2>Solar System Explorer</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Planetary Data</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</footer>
+</body>
+</html>
